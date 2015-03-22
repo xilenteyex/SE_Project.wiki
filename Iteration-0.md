@@ -20,7 +20,7 @@
 ##Couple of Scenarios:
 - As a Lady Health Worker update my visit to some patient as well as see my progress of the past (view scores of previous months)  and my future tasks etc
 - As an admin, I should be able to get trends of the progress of each LHWs, assign feedback teams to a LHW to extract QoS information about each LHW, access the page updated by the feedback team and see scores of each LHW.
- - As a member of the FeedBack Acquisition team, I should be able to add feedback about a particular lady health worker for which I was assigned the monitoring. 
+- As a member of the FeedBack Acquisition team, I should be able to add feedback about a particular lady health worker for which I was assigned the monitoring. 
 
 
 ##Expectations for next meeting
